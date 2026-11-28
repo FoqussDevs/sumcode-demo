@@ -1,0 +1,9 @@
+{
+  "name": "lotus-yoga-studio",
+  "private": true,
+  "type": "module",
+  "description": "The Lotus Yoga Studio website. Pages are published here by SumCode; the booking function lives in netlify/functions.",
+  "dependencies": {
+    "resend": "^4.0.0"
+  }
+}
