@@ -1,9 +1,9 @@
 {
-  "name": "lotus-yoga-studio",
+  "name": "northwind-wms",
   "private": true,
   "type": "module",
-  "description": "The Lotus Yoga Studio website. Pages are published here by SumCode; the booking function lives in netlify/functions.",
+  "description": "Northwind WMS, the warehouse app behind SumCode's demo workspace. Pages are published here by SumCode; the receiving function lives in netlify/functions.",
   "dependencies": {
-    "resend": "^4.0.0"
+    "@slack/webhook": "^8.0.2"
   }
 }

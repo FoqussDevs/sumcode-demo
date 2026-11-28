@@ -1,5 +1,5 @@
 # Netlify builds this repository on every push to main.
-# SumCode publishes the pages into site/; the booking function is in netlify/functions/.
+# SumCode publishes the pages into site/; the receiving function is in netlify/functions/.
 [build]
   publish = "site"
   functions = "netlify/functions"
